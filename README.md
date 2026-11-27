@@ -1,10 +1,7 @@
-# Voice Dodge — Voice-Controlled Game with an RNN Keyword Spotter
+# Voice Dodge: Voice-Controlled Game with an RNN Keyword Spotter
 
 A small arcade game where the player dodges falling rocks by saying **"left"** or **"right"**.
 The commands are recognized in real time by a Recurrent Neural Network (RNN) trained on the Google Speech Commands dataset.
-
-![Demo](assets/demo.gif)
-<!-- Record a short GIF of the game (e.g. with ScreenToGif) and save it as assets/demo.gif -->
 
 ---
 
@@ -124,4 +121,4 @@ A working microphone is required to play.
 
 ## Author
 
-**Mia Nguyen** — [LinkedIn](https://www.linkedin.com/in/mianguyen92/) · [GitHub](https://github.com/miangocnguyen92)
+**Mia Nguyen**: [GitHub](https://github.com/miangocnguyen92) · [LinkedIn](https://www.linkedin.com/in/mianguyen92/) · [Portfolio](https://mia-nguyen-portfolio.lovable.app/)
